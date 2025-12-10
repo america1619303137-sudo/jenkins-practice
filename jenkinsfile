@@ -1,0 +1,35 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                script {
+                    sh """
+                    echo "hello iam mangal singh steps"
+                    """
+                }
+            }
+        }
+
+        stage('Test') {
+            steps {
+                script {
+                    sh """
+                    echo "hello iam mangal singh test"
+                    """
+                }
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                script {
+                    sh """
+                    echo "hello iam mangal singh deploy"
+                    """
+                }
+            }
+        }
+    }
+}
